@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO and Meta Tags -->
+    <title>مسابقة تسمية التطبيق - شارك الآن واربح</title>
+    <meta
+      name="description"
+      content="شاركنا اقتراحاتك لأسماء التطبيق واكتب معنى كل اسم. هذه فرصتك لتكون جزءاً من الهوية الجديدة لتطبيقنا."
+    />
+
+    <!-- Open Graph / Social Sharing Tags -->
+    <meta property="og:title" content="مسابقة تسمية التطبيق 🌟" />
+    <meta
+      property="og:description"
+      content="دي فرصة حقيقية ومسابقة لتكون جزءاً من الهوية الجديدة. شارك أفكارك الآن!"
+    />
+    <meta property="og:image" content="assets/Images/stap-1.jpeg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_AR" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/Css/style.css" />
+  </head>
+  <body>
+    <div class="background-container">
+      <div class="form-wrapper">
+        <div class="glass-card">
+          <div class="card-header">
+            <h2>
+              <img src="assets/Icons/fxemoji_star.svg" alt="Star" />
+              كن جزء من التطبيق
+              <img src="assets/Icons/fxemoji_star.svg" alt="Star" />
+            </h2>
+          </div>
+
+          <form id="competition-form">
+            <!-- Stage 1 -->
+            <div id="stage-1" class="form-stage active">
+              <p class="subtitle">
+                شاركنا 3 اقتراحات لأسماء التطبيق واكتب معنى كل اسم.<br />
+                مش بس مسابقة... دي فرصة حقيقية تكون جزء من الهوية الجديدة
+                للتطبيق.
+              </p>
+
+              <div class="input-group">
+                <input
+                  type="text"
+                  id="fullName"
+                  name="fullName"
+                  placeholder="ادخل اسمك بالكامل"
+                  required
+                />
+              </div>
+              <div class="input-group">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="ادخل بريدك الإلكتروني"
+                  required
+                />
+              </div>
+              <div class="input-group">
+                <select id="country" name="country" required>
+                  <option value="" disabled selected>اختر البلد</option>
+                  <option value="مصر">مصر</option>
+                  <option value="السعودية">السعودية</option>
+                  <option value="الإمارات">الإمارات</option>
+                  <option value="الكويت">الكويت</option>
+                  <option value="قطر">قطر</option>
+                  <option value="عمان">عمان</option>
+                  <option value="البحرين">البحرين</option>
+                  <option value="الأردن">الأردن</option>
+                  <option value="المغرب">المغرب</option>
+                  <option value="الجزائر">الجزائر</option>
+                  <option value="تونس">تونس</option>
+                  <option value="أخرى">أخرى</option>
+                </select>
+              </div>
+
+              <button type="button" class="btn-primary" id="btn-next">
+                التالي
+              </button>
+            </div>
+
+            <!-- Stage 2 -->
+            <div id="stage-2" class="form-stage hidden">
+              <p class="subtitle">شارك الآن... ويمكن تكون أنت الفائز</p>
+
+              <!-- Suggestion 1 -->
+              <div class="suggestion-group">
+                <label>* الاقتراح الاول</label>
+                <div class="input-group">
+                  <input
+                    type="text"
+                    id="sug1_name"
+                    name="sug1_name"
+                    placeholder="ادخل اسم التطبيق"
+                    required
+                  />
+                </div>
+                <div class="input-group">
+                  <input
+                    type="text"
+                    id="sug1_desc"
+                    name="sug1_desc"
+                    placeholder="معنى الاسم ولماذا اخترته"
+                    required
+                  />
+                </div>
+              </div>
+
+              <!-- Suggestion 2 -->
+              <div class="suggestion-group">
+                <label>* الاقتراح الثانى</label>
+                <div class="input-group">
+                  <input
+                    type="text"
+                    id="sug2_name"
+                    name="sug2_name"
+                    placeholder="ادخل اسم التطبيق"
+                    required
+                  />
+                </div>
+                <div class="input-group">
+                  <input
+                    type="text"
+                    id="sug2_desc"
+                    name="sug2_desc"
+                    placeholder="معنى الاسم ولماذا اخترته"
+                    required
+                  />
+                </div>
+              </div>
+
+              <!-- Suggestion 3 -->
+              <div class="suggestion-group">
+                <label>* الاقتراح الثالث</label>
+                <div class="input-group">
+                  <input
+                    type="text"
+                    id="sug3_name"
+                    name="sug3_name"
+                    placeholder="ادخل اسم التطبيق"
+                    required
+                  />
+                </div>
+                <div class="input-group">
+                  <input
+                    type="text"
+                    id="sug3_desc"
+                    name="sug3_desc"
+                    placeholder="معنى الاسم ولماذا اخترته"
+                    required
+                  />
+                </div>
+              </div>
+
+              <button type="submit" class="btn-primary" id="btn-submit">
+                <span class="btn-text">إرسال الاقتراحات</span>
+                <span class="loader hidden"></span>
+              </button>
+
+              <!-- Back button optional, but keeps UX good -->
+              <button type="button" class="btn-secondary" id="btn-back">
+                السابق
+              </button>
+            </div>
+          </form>
+          <div id="success-message" class="hidden text-center">
+            <h3>تم إرسال اقتراحاتك بنجاح!</h3>
+            <p>شكراً لمشاركتك معنا.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="assets/Js/main.js"></script>
+  </body>
+</html>
