@@ -14,7 +14,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Make sure we have a URL for the Google Apps Script Web App
   // We will leave this empty and advise the user to replace it.
-  const GOOGLE_SCRIPT_URL = "YOUR_GOOGLE_SCRIPT_WEB_APP_URL_HERE";
+  const GOOGLE_SCRIPT_URL =
+    "https://script.google.com/macros/s/AKfycbyPJd5XvfmYMt1dV2zTGvqy0qtJ_sdXwQ-RLXU2gpPOYN1iA00EewAM8CRfxlwObvpZ/exec";
 
   // Move to next stage
   btnNext.addEventListener("click", () => {
@@ -115,7 +116,7 @@ document.addEventListener("DOMContentLoaded", () => {
           method: "POST",
           mode: "no-cors", // Important for Google Apps Script to prevent CORS errors on simple POST
           headers: {
-            "Content-Type": "application/json",
+            "Content-Type": "text/plain",
           },
           body: JSON.stringify(data),
         });

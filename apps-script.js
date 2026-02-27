@@ -15,7 +15,7 @@
 // 12. Paste the URL inside the quotes for `const GOOGLE_SCRIPT_URL = 'PASTE_URL_HERE';`.
 // ====================================================
 
-const SHEET_NAME = "Sheet1"; // Change if your sheet has a different name
+const SHEET_NAME = "Competition data"; // Change if your sheet has a different name
 
 function doPost(e) {
   try {
